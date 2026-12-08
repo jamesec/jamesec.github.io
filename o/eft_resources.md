@@ -304,73 +304,53 @@ EFT stands for Emotion-Focused Therapy, and here are the best video resources to
 - `43:56` [Leslie Greenberg on Emotion-Focused Therapy: From certainty through chaos to complexity - YouTube](https://youtube.com/watch?v=rYvcLJcpghY)
 - `59:10` [Empathy Dialog/Interview: Robert Elliott and Edwin Rutsch - YouTube](https://youtube.com/watch?v=K4V2yMyv0Po)
 
-## The Counselling Channel (CPCAB, UK) — “Purchases are closed” 
-- [Vimeo On Demand — Shutdown Notice](https://vimeo.com/ondemand/shutdown)
-	- Platform fully shut down: November 20, 2026
+## The Counselling Channel (CPCAB, UK)
+- [Products - The Counselling Channel (CPCAB, UK)](https://thecounsellingchannel.vhx.tv/products)
 
-### Leslie Greenberg - The Counselling Channel (CPCAB, UK)
-- [Working with Current and Historical Trauma (2020)](https://vimeo.com/ondemand/lesgreenbergtraumahome/)
-	- [Introducing Les Greenberg and his origins in EFT (historical trauma)](https://vimeo.com/ondemand/lesgreenbergtraumahome/395407810)
-- [Working with Core Emotion (2020)](https://vimeo.com/ondemand/lesgreenbergcorehome/)
-	- [Introducing Les Greenberg and his origins in EFT (core emotion)](https://vimeo.com/ondemand/lesgreenbergcorehome/395405247)
-- [Emotion-Focused Therapy (EFT) Playlist by The Counselling Channel - YouTube](https://youtube.com/playlist?list=PLnZkBEghFSGA8H18b4aif84MhW69D4qdt)
-	- <a href="/o/s.htm?p=leslie_videos">Leslie Greenberg’s 13 short EFT videos</a>
+### Two new videos
+  - Ladislav Timulak EFT Collection
+    - EFT: Relationships & the Need for Approval
+    - EFT: Exploring Burnout and Self-Criticism
 
-<a href="https://vimeo.com/ondemand/lesgreenbergtraumahome/" target="_blank">
-<img 
-  src="/assets/images/Working_with_Trauma_2020.png" 
-  alt="Working with Current and Historical Trauma (2020)" 
-  title="Working with Current and Historical Trauma (2020)" 
-  height="300" 
-/></a>
+### Previously
+- Leslie Greenberg - Working with Core Emotion (2020)
+  - [Emotion-Focused Therapy (EFT) Playlist by The Counselling Channel - YouTube](https://youtube.com/playlist?list=PLnZkBEghFSGA8H18b4aif84MhW69D4qdt)
+  	- <a href="/o/s.htm?p=leslie_videos">Leslie Greenberg’s 13 short EFT videos</a>
+- Leslie Greenberg - Working with Current and Historical Trauma (2020)
+- Robert Elliott - Understanding Emotion-Focused Therapy (2016)
+  - Bonus Features
+  	- [What is the difference between Person-Centred Counselling and Emotion-Focused Therapy? - YouTube](https://youtube.com/watch?v=76Chs4puBTw)
+  	- [Why are emotions important? - YouTube](https://youtube.com/watch?v=D8lmjmJ0OPg)
+  	- [Different kinds of emotional responses in EFT - YouTube](https://youtube.com/watch?v=sJl3GJLTUj4)
+  	- [Emotional Deepening process - YouTube](https://youtube.com/watch?v=kNRg2DFtgOw)
+  	- [Counselling for Depression - YouTube](https://youtube.com/watch?v=J9LuQV5yC2A)
+  	- [Unfinished business - unresolved grief - YouTube](https://youtube.com/watch?v=seg4Mrehrx8)
+- Ladislav Timulak - Transforming Emotional Pain: An Illustration of Emotion-Focused Therapy (2019)
 
-<a href="https://vimeo.com/ondemand/lesgreenbergcorehome/" target="_blank">
 <img 
   src="/assets/images/Working_with_Core_Emotion_2020.png" 
   alt="Working with Core Emotion (2020)" 
   title="Working with Core Emotion (2020)" 
-  height="300" 
-/></a>
+  height="300" />
 
-### Robert Elliott - The Counselling Channel (CPCAB, UK)
-- [Understanding Emotion-Focused Therapy (2016)](https://vimeo.com/ondemand/understandingeft)
-	- Emotion-Focused Therapy session with Robert Elliott
-	- Emotion-Focused Therapy session with commentary by Robert Elliott
-	- Emotion-Focused Therapy session debrief
-	- Barry Kopp interviews Robert Elliott
-	- Bonus Features
-		- [What is the difference between Person-Centred Counselling and Emotion-Focused Therapy? - YouTube](https://youtube.com/watch?v=76Chs4puBTw)
-		- [Why are emotions important? - YouTube](https://youtube.com/watch?v=D8lmjmJ0OPg)
-		- [Different kinds of emotional responses in EFT - YouTube](https://youtube.com/watch?v=sJl3GJLTUj4)
-		- [Emotional Deepening process - YouTube](https://youtube.com/watch?v=kNRg2DFtgOw)
-		- [Counselling for Depression - YouTube](https://youtube.com/watch?v=J9LuQV5yC2A)
-		- [Unfinished business - unresolved grief - YouTube](https://youtube.com/watch?v=seg4Mrehrx8)
+<img 
+  src="/assets/images/Working_with_Trauma_2020.png" 
+  alt="Working with Current and Historical Trauma (2020)" 
+  title="Working with Current and Historical Trauma (2020)" 
+  height="300" />
 
-<a href="https://vimeo.com/ondemand/understandingeft" target="_blank">
 <img 
   src="/assets/images/Understanding_EFT_2016.png" 
   alt="Understanding Emotion-Focused Therapy (2016)" 
   title="Understanding Emotion-Focused Therapy (2016)" 
-  height="300" 
-/></a>
+  height="300" />
 
-### Ladislav Timulak - The Counselling Channel (CPCAB, UK)
-- [Transforming Emotional Pain: An Illustration of Emotion-Focused Therapy (2019)](https://vimeo.com/ondemand/transformemotionalpain)
-	- Emotion-Focused Therapy Session
-	- Emotion-Focused Therapy Session with Commentary
-	- Discussion about EFT research developments
-	- Bonus Features
-		- Ladislav’s Review
-		- Claire’s Review
-- [An Illustration of Emotion-Focused Therapy with Dr. Ladislav Timulak - YouTube](https://youtube.com/watch?v=d63-dJcilrE)
-
-<a href="https://vimeo.com/ondemand/transformemotionalpain" target="_blank">
 <img 
   src="/assets/images/Transforming_Emotional_Pain_2019.png" 
   alt="Transforming Emotional Pain: An Illustration of Emotion-Focused Therapy (2019)" 
   title="Transforming Emotional Pain: An Illustration of Emotion-Focused Therapy (2019)" 
   height="300" 
-/></a>
+/>
 
 ## References
 - [Best video resources to learn AEDP](/o/s.htm?p=aedp_resources)
