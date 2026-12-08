@@ -8,8 +8,8 @@ EFT stands for Emotion-Focused Therapy, and here are the best video resources to
 
 ### Two new videos
   - <a href="https://thecounsellingchannel.vhx.tv/products/ladislav-emotion-focused-therapy-collection-home" target="_blank">Ladislav Timulak EFT Collection</a>
-    - <a href="https://thecounsellingchannel.vhx.tv/products/an-illustration-of-emotion-focused-therapy-home" target="_blank">EFT: Relationships & the Need for Approval</a>
     - <a href="https://thecounsellingchannel.vhx.tv/products/exploring-burnout-and-self-criticism-home" target="_blank">EFT: Exploring Burnout and Self-Criticism</a>
+    - <a href="https://thecounsellingchannel.vhx.tv/products/an-illustration-of-emotion-focused-therapy-home" target="_blank">EFT: Relationships & the Need for Approval</a>
 
 ### Previously
 - <a href="https://thecounsellingchannel.vhx.tv/products/les-greenberg-working-with-core-emotion" target="_blank">Leslie Greenberg - Working with Core Emotion (2020)</a>
