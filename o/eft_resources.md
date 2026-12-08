@@ -308,16 +308,16 @@ EFT stands for Emotion-Focused Therapy, and here are the best video resources to
 - [Products - The Counselling Channel (CPCAB, UK)](https://thecounsellingchannel.vhx.tv/products)
 
 ### Two new videos
-  - Ladislav Timulak EFT Collection
-    - EFT: Relationships & the Need for Approval
-    - EFT: Exploring Burnout and Self-Criticism
+  - <a href="https://thecounsellingchannel.vhx.tv/products/ladislav-emotion-focused-therapy-collection-home" target="_blank">Ladislav Timulak EFT Collection</a>
+    - <a href="https://thecounsellingchannel.vhx.tv/products/an-illustration-of-emotion-focused-therapy-home" target="_blank">EFT: Relationships & the Need for Approval</a>
+    - <a href="https://thecounsellingchannel.vhx.tv/products/exploring-burnout-and-self-criticism-home" target="_blank">EFT: Exploring Burnout and Self-Criticism</a>
 
 ### Previously
-- Leslie Greenberg - Working with Core Emotion (2020)
+- <a href="https://thecounsellingchannel.vhx.tv/products/les-greenberg-working-with-core-emotion" target="_blank">Leslie Greenberg - Working with Core Emotion (2020)</a>
   - [Emotion-Focused Therapy (EFT) Playlist by The Counselling Channel - YouTube](https://youtube.com/playlist?list=PLnZkBEghFSGA8H18b4aif84MhW69D4qdt)
   	- <a href="/o/s.htm?p=leslie_videos">Leslie Greenberg’s 13 short EFT videos</a>
-- Leslie Greenberg - Working with Current and Historical Trauma (2020)
-- Robert Elliott - Understanding Emotion-Focused Therapy (2016)
+- <a href="https://thecounsellingchannel.vhx.tv/products/les-greenberg-current-and-historical-trauma" target="_blank">Leslie Greenberg - Working with Current and Historical Trauma (2020)</a>
+- <a href="https://thecounsellingchannel.vhx.tv/products/home-understanding-emotion-focused-therapy" target="_blank">Robert Elliott - Understanding Emotion-Focused Therapy (2016)</a>
   - Bonus Features
   	- [What is the difference between Person-Centred Counselling and Emotion-Focused Therapy? - YouTube](https://youtube.com/watch?v=76Chs4puBTw)
   	- [Why are emotions important? - YouTube](https://youtube.com/watch?v=D8lmjmJ0OPg)
@@ -325,26 +325,36 @@ EFT stands for Emotion-Focused Therapy, and here are the best video resources to
   	- [Emotional Deepening process - YouTube](https://youtube.com/watch?v=kNRg2DFtgOw)
   	- [Counselling for Depression - YouTube](https://youtube.com/watch?v=J9LuQV5yC2A)
   	- [Unfinished business - unresolved grief - YouTube](https://youtube.com/watch?v=seg4Mrehrx8)
-- Ladislav Timulak - Transforming Emotional Pain: An Illustration of Emotion-Focused Therapy (2019)
+- <a href="https://thecounsellingchannel.vhx.tv/products/transforming-emotional-pain-an-illustration-of-emotion-focused-therapy-home-license" target="_blank">Ladislav Timulak - Transforming Emotional Pain: An Illustration of Emotion-Focused Therapy (2019)</a>
 
+<a href="https://thecounsellingchannel.vhx.tv/products/les-greenberg-working-with-core-emotion" target="_blank">
 <img 
   src="/assets/images/Working_with_Core_Emotion_2020.png" 
   alt="Working with Core Emotion (2020)" 
   title="Working with Core Emotion (2020)" 
-  height="300" /> <img 
+  height="300" /></a>
+
+<a href="https://thecounsellingchannel.vhx.tv/products/les-greenberg-current-and-historical-trauma" target="_blank">
+<img 
   src="/assets/images/Working_with_Trauma_2020.png" 
   alt="Working with Current and Historical Trauma (2020)" 
   title="Working with Current and Historical Trauma (2020)" 
-  height="300" /> <img 
+  height="300" /></a>
+
+<a href="https://thecounsellingchannel.vhx.tv/products/home-understanding-emotion-focused-therapy" target="_blank">
+<img 
   src="/assets/images/Understanding_EFT_2016.png" 
   alt="Understanding Emotion-Focused Therapy (2016)" 
   title="Understanding Emotion-Focused Therapy (2016)" 
-  height="300" /> <img 
+  height="300" /></a>
+
+<a href="https://thecounsellingchannel.vhx.tv/products/transforming-emotional-pain-an-illustration-of-emotion-focused-therapy-home-license" target="_blank">
+<img 
   src="/assets/images/Transforming_Emotional_Pain_2019.png" 
   alt="Transforming Emotional Pain: An Illustration of Emotion-Focused Therapy (2019)" 
   title="Transforming Emotional Pain: An Illustration of Emotion-Focused Therapy (2019)" 
   height="300" 
-/>
+/></a>
 
 ## References
 - [Best video resources to learn AEDP](/o/s.htm?p=aedp_resources)
