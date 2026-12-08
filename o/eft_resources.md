@@ -1,5 +1,5 @@
 # Best video resources to learn EFT
-`Updated: Nov 25, 2026 / Jul 6, 2026`
+`Updated: Dec 8, 2026 / Jul 6, 2026`
 
 EFT stands for Emotion-Focused Therapy, and here are the best video resources to learn EFT.
 
