@@ -331,21 +331,15 @@ EFT stands for Emotion-Focused Therapy, and here are the best video resources to
   src="/assets/images/Working_with_Core_Emotion_2020.png" 
   alt="Working with Core Emotion (2020)" 
   title="Working with Core Emotion (2020)" 
-  height="300" />
-
-<img 
+  height="300" /> <img 
   src="/assets/images/Working_with_Trauma_2020.png" 
   alt="Working with Current and Historical Trauma (2020)" 
   title="Working with Current and Historical Trauma (2020)" 
-  height="300" />
-
-<img 
+  height="300" /> <img 
   src="/assets/images/Understanding_EFT_2016.png" 
   alt="Understanding Emotion-Focused Therapy (2016)" 
   title="Understanding Emotion-Focused Therapy (2016)" 
-  height="300" />
-
-<img 
+  height="300" /> <img 
   src="/assets/images/Transforming_Emotional_Pain_2019.png" 
   alt="Transforming Emotional Pain: An Illustration of Emotion-Focused Therapy (2019)" 
   title="Transforming Emotional Pain: An Illustration of Emotion-Focused Therapy (2019)" 
