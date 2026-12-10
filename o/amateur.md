@@ -18,7 +18,8 @@ Storyline from IMDb.
 > When his supervisors at the CIA refuse to take action after his wife is killed in a London terrorist attack, a decoder takes matters into his own hands.
 
 ## Movie notes
-- `00:40:15` Henderson: Paralyzing, isn’t it? (GUN CLICKS) Pointing a live weapon at someone like that.
+`00:40:15`  
+- Henderson: Paralyzing, isn’t it? (GUN CLICKS) Pointing a live weapon at someone like that.
 	- You have to either be very confident or very stupid, which is its own kind of confidence. 
 	- Truth is you don’t have that kinda confidence. And you are not stupid. Not in the slightest. You’re just not a killer, Charlie. 
 	- People have certain gifts. 
