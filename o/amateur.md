@@ -23,6 +23,7 @@ Storyline from IMDb.
 	- You have to either be very confident or very stupid, which is its own kind of confidence. 
 	- Truth is you don’t have that kinda confidence. And you are not stupid. Not in the slightest. You’re just not a killer, Charlie. 
 	- People have certain gifts. 
-	- You can’t do what I do, no matter how much I train you… as much as you can’t teach me how to break code. I can’t make you into something that you’re not. I’m sorry. 
+	- You can’t do what I do, no matter how much I train you… as much as you can’t teach me how to break code.
+	- I can’t make you into something that you’re not. I’m sorry. 
 - Charlie: When the time comes… I’ll pull-- I’ll pull the trigger. 
 - Henderson: When the time comes… you won’t even remember which end of the gun the bullet comes out of.
