@@ -19,3 +19,7 @@ Author: Cal Newport
 
 ## produce and thrive
 - If you don’t produce, you won’t thrive—no matter how skilled or talented you are.
+
+## references
+- [Rules For Deep Work — Updated for 2026 | Cal Newport](https://youtube.com/watch?v=nPzFhkTe2Uw)
+- [Success in a distracted world: DEEP WORK by Cal Newport - Productivity Game](https://youtube.com/watch?v=gTaJhjQHcf8)
