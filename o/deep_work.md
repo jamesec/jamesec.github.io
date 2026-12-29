@@ -15,7 +15,7 @@ Author: Cal Newport
 ---
 
 ## Deep work versus shallow work
--Deep Work: Professional activities performed in a state of **distraction-free concentration** that push your cognitive capabilities to their limit. These efforts **create new value**, improve your skill, and are hard to replicate.
+- Deep Work: Professional activities performed in a state of **distraction-free concentration** that push your cognitive capabilities to their limit. These efforts **create new value**, improve your skill, and are hard to replicate.
 
 ## produce and thrive
--If you don’t produce, you won’t thrive—no matter how skilled or talented you are.
+- If you don’t produce, you won’t thrive—no matter how skilled or talented you are.
